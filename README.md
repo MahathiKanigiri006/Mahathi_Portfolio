@@ -1,32 +1,31 @@
-# Kanigiri Mahathi — Portfolio
+# Mahathi Portfolio
 
-A responsive React portfolio for full-stack development work, computer science fundamentals, and quantum technology exploration.
-The theme follows the system preference by default; the header toggle saves a manual choice locally.
+Welcome to my personal portfolio!
 
-## Run locally
+I'm Kanigiri Mahathi, a B.Tech Computer Science and Engineering student at RGUKT RK Valley, with a minor in Quantum Technologies.
 
-```bash
-npm install
-npm run dev
-```
+## About Me
 
-Create a production build with `npm run build`; preview it locally with `npm run preview`.
+I'm interested in Java Full Stack Development, Data Structures and Algorithms, and Post-Quantum Cryptography.
 
-## Updating portfolio content
+## Technologies
 
-- Personal details, skills, achievements, and project case studies live in `src/data/portfolioData.js`.
-- Certificate metadata and category labels live in `src/data/portfolioData.js` in the `certificates` and `certificateCategories` exports. To add a certificate, place the original file in `public/`, then add its title, identifiable issuer/date, category, and file path there. PDF or unsupported-image thumbnails can be added under `public/images/certificate-previews/`.
-- The Infosys internship card uses the `infosys-internship` certificate entry, so its gallery card and experience button always open the same original file.
-- Images and project illustrations live in `public/images/`.
-- Replace `/images/portrait-placeholder.svg` in `src/App.jsx` with a personal portrait when one is available.
-- Add confirmed project repository or demo URLs to the corresponding `repositoryUrl` and `liveUrl` fields. Empty URLs are intentionally not linked.
-- Add a resume at `public/Kanigiri_Mahathi_Resume.pdf` to enable the resume viewing and download options.
+- Java
+- Python
+- JavaScript
+- React.js
+- Angular
+- Spring Boot
+- HTML & CSS
+- PostgreSQL
+- MySQL
+- REST APIs
 
-Project artwork is illustrative rather than a representation of the actual applications. Replace it with project screenshots when available.
+## Projects
 
-## Deploy to Vercel
+Explore my portfolio to learn about my projects, technical contributions, and experience.
 
-Import the repository into Vercel and use the Vite defaults:
+## Connect With Me
 
-- Build command: `npm run build`
-- Output directory: `dist`
+- GitHub: https://github.com/MahathiKanigiri006
+- LinkedIn: https://www.linkedin.com/in/kanigiri-mahathi-012566324
