@@ -404,7 +404,7 @@ function App() {
             <motion.div className="hero-visual" initial={reduceMotion ? false : { opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: reduceMotion ? 0 : 0.8, delay: reduceMotion ? 0 : 0.12 }}>
               <div className="visual-orbit orbit-one" />
               <div className="visual-orbit orbit-two" />
-              <img className="hero-portrait" src="/images/mahathi-portrait.webp" alt="Portrait of Kanigiri Mahathi." width="548" height="636" decoding="async" />
+              <img className="hero-portrait" src={`${import.meta.env.BASE_URL}images/mahathi-portrait.webp`} alt="Portrait of Kanigiri Mahathi." width="548" height="636" decoding="async" />
               <div className="floating-card floating-java"><Code2 size={18} /><div><small>Building with</small><b>Java + Spring</b></div></div>
             </motion.div>
           </div>
@@ -416,7 +416,7 @@ function App() {
             <motion.div className="about-grid" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} variants={entranceVariants}>
               <div className="about-visual">
                 <figure className="workspace-photo">
-                  <img src="/images/developer-workspace.webp" alt="A bright software developer workspace with a laptop, notebook, and desk essentials." width="1200" height="799" loading="lazy" decoding="async" />
+                  <img src={`${import.meta.env.BASE_URL}images/developer-workspace.webp`} alt="A bright software developer workspace with a laptop, notebook, and desk essentials." width="1200" height="799" loading="lazy" decoding="async" />
                   <figcaption>Everyday tools for thoughtful engineering <span>Photography via Unsplash</span></figcaption>
                 </figure>
               </div>
@@ -476,7 +476,7 @@ function App() {
                 </div>
               </div>
               <figure className="quantum-visual">
-                <img src="/images/quantum-circuit.svg" alt="Quantum circuit illustration with qubit wires, gate symbols, and a controlled operation." width="720" height="440" loading="lazy" decoding="async" />
+                <img src={`${import.meta.env.BASE_URL}images/quantum-circuit.svg`} alt="Quantum circuit illustration with qubit wires, gate symbols, and a controlled operation." width="720" height="440" loading="lazy" decoding="async" />
                 <figcaption>Quantum concepts · learning and project exploration</figcaption>
               </figure>
             </motion.div>
