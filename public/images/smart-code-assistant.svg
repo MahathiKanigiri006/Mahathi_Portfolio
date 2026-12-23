@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" fill="none">
+  <defs><linearGradient id="bg" x1="80" y1="20" x2="1100" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#F9F7FC"/><stop offset="1" stop-color="#EEEAF7"/></linearGradient></defs>
+  <rect width="1200" height="600" rx="28" fill="url(#bg)"/>
+  <rect x="111" y="83" width="685" height="432" rx="20" fill="#302A3B"/>
+  <rect x="111" y="83" width="685" height="54" rx="20" fill="#3C3548"/>
+  <path d="M111 117v20h685v-20" fill="#3C3548"/>
+  <circle cx="145" cy="110" r="7" fill="#D6C9E8"/><circle cx="169" cy="110" r="7" fill="#A894C6"/><circle cx="193" cy="110" r="7" fill="#75658E"/>
+  <text x="147" y="190" fill="#B9A2E3" font-family="monospace" font-size="22">public class</text><text x="305" y="190" fill="#F2ECFA" font-family="monospace" font-size="22">Assistant</text>
+  <text x="178" y="237" fill="#8BC5B6" font-family="monospace" font-size="20">public String</text><text x="331" y="237" fill="#E4D7F4" font-family="monospace" font-size="20">suggest()</text>
+  <text x="210" y="284" fill="#D8D1E2" font-family="monospace" font-size="18">return</text><text x="286" y="284" fill="#E4BB8B" font-family="monospace" font-size="18">"A clearer next step";</text>
+  <text x="178" y="331" fill="#8BC5B6" font-family="monospace" font-size="20">}</text><text x="147" y="378" fill="#B9A2E3" font-family="monospace" font-size="22">}</text>
+  <path d="M880 139h211a24 24 0 0 1 24 24v219a24 24 0 0 1-24 24h-78l-47 45v-45h-86a24 24 0 0 1-24-24V163a24 24 0 0 1 24-24Z" fill="white" stroke="#DED6EA" stroke-width="3"/>
+  <circle cx="919" cy="191" r="17" fill="#EEE8F7"/><path d="M912 191h14m-7-7v14" stroke="#7051B2" stroke-width="2" stroke-linecap="round"/>
+  <rect x="952" y="181" width="111" height="8" rx="4" fill="#D8CDE9"/><rect x="952" y="198" width="76" height="6" rx="3" fill="#EBE6F2"/>
+  <rect x="916" y="245" width="160" height="9" rx="4.5" fill="#E5E0EB"/><rect x="916" y="269" width="138" height="9" rx="4.5" fill="#E5E0EB"/><rect x="916" y="293" width="151" height="9" rx="4.5" fill="#E5E0EB"/>
+  <rect x="916" y="328" width="113" height="35" rx="10" fill="#6545B9"/><text x="972" y="351" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="13" font-weight="700">Ask assistant</text>
+  <text x="112" y="558" fill="#786A91" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">THOUGHTFUL CODE. FASTER ITERATION.</text>
+</svg>

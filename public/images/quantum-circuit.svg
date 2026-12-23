@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" fill="none">
+  <defs>
+    <linearGradient id="background" x1="28" y1="24" x2="690" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBF9FE"/>
+      <stop offset="1" stop-color="#EDE7F7"/>
+    </linearGradient>
+    <linearGradient id="gate" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#9071C9"/>
+      <stop offset="1" stop-color="#6245A5"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#CFC3E3" fill-opacity=".52"/>
+    </pattern>
+  </defs>
+  <rect width="720" height="440" rx="24" fill="url(#background)"/>
+  <rect x="18" y="18" width="684" height="404" rx="18" fill="url(#dots)" opacity=".6"/>
+  <text x="42" y="61" fill="#776493" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">QUANTUM CIRCUIT · CONCEPT</text>
+  <circle cx="635" cy="57" r="22" stroke="#BDAAD9" stroke-width="1.5"/>
+  <circle cx="635" cy="57" r="7" fill="#8568B9"/>
+  <circle cx="635" cy="57" r="3" fill="#F9F7FC"/>
+
+  <text x="48" y="153" fill="#6B5B82" font-family="Arial,sans-serif" font-size="13" font-weight="700">q₀</text>
+  <text x="48" y="218" fill="#6B5B82" font-family="Arial,sans-serif" font-size="13" font-weight="700">q₁</text>
+  <text x="48" y="283" fill="#6B5B82" font-family="Arial,sans-serif" font-size="13" font-weight="700">q₂</text>
+  <text x="48" y="348" fill="#6B5B82" font-family="Arial,sans-serif" font-size="13" font-weight="700">q₃</text>
+
+  <path d="M82 148H632M82 213H632M82 278H632M82 343H632" stroke="#9B8AB4" stroke-width="2"/>
+  <rect x="151" y="127" width="42" height="42" rx="9" fill="url(#gate)"/>
+  <text x="172" y="153" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">H</text>
+  <rect x="238" y="192" width="42" height="42" rx="9" fill="#F9F7FC" stroke="#8C72B8" stroke-width="2"/>
+  <text x="259" y="219" text-anchor="middle" fill="#63479F" font-family="Arial,sans-serif" font-size="15" font-weight="700">X</text>
+  <rect x="319" y="257" width="42" height="42" rx="9" fill="#F9F7FC" stroke="#8C72B8" stroke-width="2"/>
+  <text x="340" y="284" text-anchor="middle" fill="#63479F" font-family="Arial,sans-serif" font-size="15" font-weight="700">Z</text>
+
+  <path d="M426 148V278" stroke="#7055A5" stroke-width="2.5"/>
+  <circle cx="426" cy="148" r="7" fill="#7055A5"/>
+  <circle cx="426" cy="278" r="15" fill="#F9F7FC" stroke="#7055A5" stroke-width="2"/>
+  <path d="M426 269V287M417 278H435" stroke="#7055A5" stroke-width="2"/>
+
+  <rect x="529" y="322" width="42" height="42" rx="9" fill="#F9F7FC" stroke="#8C72B8" stroke-width="2"/>
+  <path d="M541 351L550 334L559 351" stroke="#7055A5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M545 354H555" stroke="#7055A5" stroke-width="2" stroke-linecap="round"/>
+  <text x="582" y="348" fill="#776493" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1">MEASURE</text>
+
+  <path d="M126 390H594" stroke="#C8BBDD" stroke-width="1.5"/>
+  <circle cx="126" cy="390" r="4" fill="#8568B9"/>
+  <circle cx="594" cy="390" r="4" fill="#8568B9"/>
+  <text x="360" y="397" text-anchor="middle" fill="#776493" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="1.4">QUBITS · GATES · MEASUREMENT</text>
+</svg>

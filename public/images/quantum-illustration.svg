@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 440" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="20" x2="570" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#F8F5FD"/><stop offset="1" stop-color="#E8E0F3"/></linearGradient>
+    <linearGradient id="core" x1="236" y1="140" x2="364" y2="299" gradientUnits="userSpaceOnUse"><stop stop-color="#8D70C2"/><stop offset="1" stop-color="#573A9B"/></linearGradient>
+  </defs>
+  <rect width="600" height="440" rx="28" fill="url(#bg)"/>
+  <ellipse cx="300" cy="220" rx="218" ry="77" stroke="#B4A0D5" stroke-width="2"/>
+  <ellipse cx="300" cy="220" rx="77" ry="177" transform="rotate(34 300 220)" stroke="#9076BD" stroke-opacity=".8" stroke-width="2"/>
+  <ellipse cx="300" cy="220" rx="77" ry="177" transform="rotate(-34 300 220)" stroke="#C4B5DE" stroke-width="2"/>
+  <circle cx="300" cy="220" r="52" fill="url(#core)"/><circle cx="300" cy="220" r="25" fill="#F9F7FC"/><circle cx="300" cy="220" r="10" fill="#7658B5"/>
+  <circle cx="87" cy="220" r="11" fill="#8063B7"/><circle cx="455" cy="92" r="10" fill="#B49DD5"/><circle cx="445" cy="352" r="10" fill="#9076BD"/><circle cx="236" cy="48" r="9" fill="#B49DD5"/>
+  <path d="M74 378h452" stroke="#D9CFE8" stroke-width="2"/>
+  <text x="300" y="407" text-anchor="middle" fill="#655580" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">QUANTUM TECHNOLOGIES</text>
+</svg>
