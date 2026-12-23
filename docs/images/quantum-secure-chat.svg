@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="36" y1="15" x2="1164" y2="585" gradientUnits="userSpaceOnUse"><stop stop-color="#F8F6FC"/><stop offset="1" stop-color="#ECE7F5"/></linearGradient>
+    <linearGradient id="orb" x1="438" y1="171" x2="763" y2="485" gradientUnits="userSpaceOnUse"><stop stop-color="#DCCFF0"/><stop offset="1" stop-color="#BBA8DC"/></linearGradient>
+  </defs>
+  <rect width="1200" height="600" rx="28" fill="url(#bg)"/>
+  <circle cx="600" cy="313" r="150" fill="url(#orb)" fill-opacity=".38"/>
+  <ellipse cx="600" cy="313" rx="310" ry="112" stroke="#A792CD" stroke-width="3"/>
+  <ellipse cx="600" cy="313" rx="112" ry="245" transform="rotate(35 600 313)" stroke="#8E75BC" stroke-opacity=".75" stroke-width="3"/>
+  <ellipse cx="600" cy="313" rx="112" ry="245" transform="rotate(-35 600 313)" stroke="#C2B2DD" stroke-width="3"/>
+  <circle cx="600" cy="313" r="45" fill="#6545B9"/><circle cx="600" cy="313" r="19" fill="#F8F6FC"/>
+  <circle cx="894" cy="313" r="15" fill="#8063B7"/><circle cx="485" cy="105" r="13" fill="#B49DD5"/><circle cx="473" cy="522" r="13" fill="#A58ACD"/>
+  <circle cx="680" cy="88" r="12" fill="#8063B7"/><circle cx="710" cy="520" r="12" fill="#B49DD5"/>
+  <rect x="72" y="80" width="262" height="132" rx="18" fill="white" fill-opacity=".92" stroke="#E4DDED" stroke-width="2"/>
+  <text x="101" y="120" fill="#6545B9" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2">POST-QUANTUM</text>
+  <text x="101" y="158" fill="#342A48" font-family="Arial,sans-serif" font-size="23" font-weight="700">Secure exchange</text>
+  <text x="101" y="184" fill="#80788D" font-family="Arial,sans-serif" font-size="14">LWE-based exploration</text>
+  <path d="m944 174 17 17 34-39" stroke="#7658AE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="882" y="412" width="238" height="72" rx="15" fill="white" fill-opacity=".9" stroke="#E4DDED" stroke-width="2"/>
+  <path d="M916 448v-10a11 11 0 0 1 22 0v10m-25 0h28v21h-28z" stroke="#7253B2" stroke-width="3" stroke-linejoin="round"/>
+  <text x="959" y="450" fill="#514763" font-family="Arial,sans-serif" font-size="15" font-weight="700">Private by design</text>
+  <text x="959" y="470" fill="#91899D" font-family="Arial,sans-serif" font-size="12">Secure communication</text>
+</svg>

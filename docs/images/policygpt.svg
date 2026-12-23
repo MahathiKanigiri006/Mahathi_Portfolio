@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" fill="none">
+  <defs><linearGradient id="bg" x1="50" y1="40" x2="1140" y2="570" gradientUnits="userSpaceOnUse"><stop stop-color="#F8F6FC"/><stop offset="1" stop-color="#ECE8F5"/></linearGradient></defs>
+  <rect width="1200" height="600" rx="28" fill="url(#bg)"/>
+  <rect x="158" y="86" width="440" height="428" rx="18" fill="white" stroke="#E0D9EB" stroke-width="3"/>
+  <path d="M208 162h282M208 199h235M208 277h282M208 314h235M208 392h282M208 429h192" stroke="#DCD6E6" stroke-width="11" stroke-linecap="round"/>
+  <path d="M208 125h110" stroke="#8064B5" stroke-width="10" stroke-linecap="round"/>
+  <rect x="206" y="230" width="320" height="20" rx="10" fill="#F0ECF7"/><rect x="206" y="345" width="320" height="20" rx="10" fill="#F0ECF7"/>
+  <circle cx="784" cy="281" r="132" fill="#E2D9F0"/>
+  <circle cx="784" cy="281" r="94" fill="#F9F7FC" stroke="#7658AE" stroke-width="12"/>
+  <circle cx="784" cy="281" r="52" fill="#EEE8F7"/><path d="m850 348 97 97" stroke="#6545B9" stroke-width="24" stroke-linecap="round"/>
+  <path d="M745 281h78m-39-39v78" stroke="#9378C3" stroke-width="6" stroke-linecap="round"/>
+  <rect x="864" y="116" width="236" height="77" rx="15" fill="white" stroke="#E1D9ED" stroke-width="2"/>
+  <circle cx="895" cy="154" r="12" fill="#7658AE"/><path d="m890 154 4 4 7-8" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="921" y="151" fill="#473B5C" font-family="Arial,sans-serif" font-size="16" font-weight="700">Verified policy result</text><text x="921" y="172" fill="#91899D" font-family="Arial,sans-serif" font-size="12">Relevant sections found</text>
+  <text x="158" y="558" fill="#786A91" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">POLICY DISCOVERY, MADE CLEARER.</text>
+</svg>

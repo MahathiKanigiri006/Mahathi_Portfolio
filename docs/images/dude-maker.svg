@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="70" y1="40" x2="1100" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F6FC"/><stop offset="1" stop-color="#EEE8F8"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="800" y1="170" x2="800" y2="405" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#876AC3"/><stop offset="1" stop-color="#56399C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="600" rx="28" fill="url(#bg)"/>
+  <path d="M0 433 164 372l134 35 161-130 149 50 121-106 171 42 119-96 181 57v376H0V433Z" fill="#E3DCF0"/>
+  <path d="m0 476 165-61 123 41 160-106 142 54 143-98 167 59 129-87 171 56v266H0V476Z" fill="#D7CCE9"/>
+  <path d="M0 522h1200" stroke="#fff" stroke-opacity=".8" stroke-width="3"/>
+  <path d="M474 0v180m0 0c0 13-11 24-24 24h-84m108-24c0 13 11 24 24 24h90" stroke="#C8B8E0" stroke-width="3" stroke-dasharray="8 10"/>
+  <path d="M800 178c-52 0-94 42-94 94 0 68 94 171 94 171s94-103 94-171c0-52-42-94-94-94Z" fill="url(#pin)"/>
+  <circle cx="800" cy="270" r="32" fill="#F8F6FC"/><circle cx="800" cy="270" r="16" fill="#B49AD9"/>
+  <circle cx="358" cy="371" r="19" fill="#8063B9"/><circle cx="358" cy="371" r="7" fill="white"/>
+  <circle cx="1015" cy="387" r="19" fill="#8063B9"/><circle cx="1015" cy="387" r="7" fill="white"/>
+  <rect x="70" y="68" width="264" height="112" rx="16" fill="white" fill-opacity=".92"/>
+  <text x="98" y="111" fill="#7356AB" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">NEARBY NETWORK</text>
+  <text x="98" y="151" fill="#342A48" font-family="Arial,sans-serif" font-size="30" font-weight="700">Find your circle</text>
+  <rect x="835" y="459" width="265" height="70" rx="14" fill="white" fill-opacity=".9"/>
+  <circle cx="873" cy="494" r="15" fill="#E8E1F3"/><path d="M867 494h12m-6-6v12" stroke="#684AA9" stroke-width="2" stroke-linecap="round"/>
+  <text x="902" y="500" fill="#5D536D" font-family="Arial,sans-serif" font-size="18" font-weight="600">Within 5 km</text>
+</svg>
