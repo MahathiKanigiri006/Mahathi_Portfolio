@@ -60,7 +60,14 @@ export const projects = [
     problem: 'Traditional social networking experiences do not always prioritise geographical proximity. Users can find it difficult to discover relevant profiles in their immediate surroundings through a simple, location-aware interface.',
     solution: 'Dude Maker provides authenticated user profiles and configurable local discovery ranges, helping users identify nearby people and manage relationships through blocking, unblocking, and one-to-one connection workflows.',
     architecture: 'React renders the discovery and profile experience; Spring Boot exposes application services; PostgreSQL stores the user and application data; Google Authentication supports sign-in; and CI/CD automates development workflows.',
-    features: ['Location-based discovery within 5 km and 10 km search ranges', 'Google Authentication for secure account access', 'Profile management and nearby-profile information', 'Distance and estimated travel-time presentation', 'One-to-one connection management', 'User blocking and unblocking'],
+    features: [
+      'Location-based discovery within 5 km and 10 km search ranges',
+      'Google Authentication for secure account access',
+      'Profile management and nearby-profile information',
+      'Distance and estimated travel-time presentation',
+      'One-to-one connection management',
+      'User blocking and unblocking',
+    ],
     technologies: ['Java', 'Spring Boot', 'React.js', 'PostgreSQL', 'Google Authentication', 'CI/CD'],
     applications: 'Campus communities, local interest groups, event networking, neighbourhood discovery, and regional community applications.',
     contributions: [
@@ -89,7 +96,14 @@ export const projects = [
     problem: 'Developers can benefit from a focused web interface that turns programming questions into structured, AI-assisted interactions instead of switching between separate tools.',
     solution: 'The application provides a React-based chat and assistance workflow backed by Spring Boot and Groq API integration, with PostgreSQL support for application data.',
     architecture: 'A React client sends requests to Spring Boot REST endpoints. Backend services validate and forward requests to the Groq API, then prepare responses for the frontend. PostgreSQL integration supports application data management.',
-    features: ['Interactive AI-powered coding assistance', 'React-based developer interface', 'Spring Boot REST API backend', 'Groq API integration', 'PostgreSQL-backed application data', 'Frontend-to-backend request and response handling'],
+    features: [
+      'Interactive AI-powered coding assistance',
+      'React-based developer interface',
+      'Spring Boot REST API backend',
+      'Groq API integration',
+      'PostgreSQL-backed application data',
+      'Frontend-to-backend request and response handling',
+    ],
     technologies: ['React', 'Java', 'Spring Boot', 'Groq API', 'REST APIs', 'PostgreSQL'],
     applications: 'Developer learning, code explanation, debugging support, technical prompt exploration, and coding education.',
     contributions: [
@@ -117,7 +131,13 @@ export const projects = [
     problem: 'Policy documents can be lengthy and difficult to search manually, making it time-consuming to locate relevant information.',
     solution: 'PolicyGPT provides a structured application interface for discovering and retrieving policy-related information through backend processing and organized data.',
     architecture: 'Angular presents search and result views; backend services coordinate retrieval and application processing; database components store and organize policy data; and Python/FastAPI components support server-side functionality.',
-    features: ['Policy information search and discovery', 'Structured policy data management', 'Angular frontend interface', 'Backend processing and database integration', 'Team-based retrieval workflow'],
+    features: [
+      'Policy information search and discovery',
+      'Structured policy data management',
+      'Angular frontend interface',
+      'Backend processing and database integration',
+      'Team-based retrieval workflow',
+    ],
     technologies: ['Angular', 'Python', 'FastAPI', 'PostgreSQL', 'Supabase'],
     applications: 'Policy research, document discovery, public-information portals, institutional knowledge search, and assisted policy analysis.',
     contributions: [
@@ -145,7 +165,14 @@ export const projects = [
     problem: 'Quantum computing creates a need to study cryptographic approaches that do not rely on conventional assumptions. This project explores that topic through a small, visible messaging demonstration.',
     solution: 'The application provides a signup, send-message, and receive-message workflow that separates visible ciphertext from the receiver-facing decrypted output and includes a simple lattice key-generation demonstration.',
     architecture: 'Flask routes handle signup and messaging. An in-memory Python store holds users and messages. A NumPy-based key-generation module creates sample public/private values; the active message encryption and decryption functions use a reversible alphabet shift, not a production LWE cryptosystem.',
-    features: ['Flask-based user and messaging workflow', 'Public/private value generation demonstration', 'Sender, receiver, and ciphertext views', 'In-memory message storage', 'NumPy lattice-key-generation exploration', 'Receiver-side decryption demonstration'],
+    features: [
+      'Flask-based user and messaging workflow',
+      'Public/private value generation demonstration',
+      'Sender, receiver, and ciphertext views',
+      'In-memory message storage',
+      'NumPy lattice-key-generation exploration',
+      'Receiver-side decryption demonstration',
+    ],
     technologies: ['Python', 'Flask', 'NumPy', 'HTML', 'CSS', 'JavaScript'],
     applications: 'Cryptography education, secure-messaging workflow prototyping, and introductory exploration of post-quantum security concepts.',
     contributions: [
@@ -216,6 +243,6 @@ export const certificates = [
     title: 'Full Stack Developer Bootcamp — Master Frontend to Backend',
     issuer: 'GeeksforGeeks',
     category: certificateCategories[1],
-    file: '/Certificate%20GFG.jpg',
+    file: '/Certificate_GFG.jpg',
   },
 ]

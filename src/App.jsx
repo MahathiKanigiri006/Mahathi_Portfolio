@@ -6,6 +6,7 @@ import {
   Moon, Sun, Terminal, X, ZoomIn, ZoomOut,
 } from 'lucide-react'
 import { achievements, certificateCategories, certificates, highlights, navItems, personal, projects, quantumMilestones, skillCategories } from './data/portfolioData'
+import { assetUrl } from './utils/assetUrl'
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
@@ -21,9 +22,13 @@ const COPYRIGHT_YEAR = 2026
 const THEME_STORAGE_KEY = 'maha-portfolio-theme'
 
 function getInitialTheme() {
-  const savedTheme = window.localStorage.getItem(THEME_STORAGE_KEY)
-  if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+  try {
+    const savedTheme = window.localStorage.getItem(THEME_STORAGE_KEY)
+    if (savedTheme === 'light' || savedTheme === 'dark') return savedTheme
+  } catch {
+    // The app can still use dark mode when storage is unavailable.
+  }
+  return 'dark'
 }
 
 function useEntranceVariants() {
@@ -88,7 +93,8 @@ function CertificateViewer({ certificate, onClose }) {
   const [error, setError] = useState(false)
   const closeButtonRef = useRef(null)
   const isPdf = certificate.file.toLowerCase().endsWith('.pdf')
-  const viewerFile = certificate.viewerFile ?? certificate.file
+  const certificateFile = assetUrl(certificate.file)
+  const viewerFile = assetUrl(certificate.viewerFile ?? certificate.preview ?? certificate.file)
 
   useEffect(() => {
     const previousFocus = document.activeElement
@@ -135,7 +141,7 @@ function CertificateViewer({ certificate, onClose }) {
             <span aria-live="polite">{Math.round(zoom * 100)}%</span>
             <button type="button" onClick={() => setZoom((value) => Math.min(3, value + .25))} aria-label="Zoom in" disabled={zoom >= 3}><ZoomIn size={18} /></button>
             <button type="button" onClick={() => setZoom(1)} aria-label="Reset zoom" disabled={zoom === 1}>Fit</button>
-            <a href={certificate.file} download><Download size={17} /> Download</a>
+            <a href={certificateFile} download><Download size={17} /> Download</a>
             <button ref={closeButtonRef} type="button" onClick={onClose} aria-label="Close certificate viewer"><X size={19} /></button>
           </div>
         </div>
@@ -144,7 +150,7 @@ function CertificateViewer({ certificate, onClose }) {
             ? <div className="certificate-error">The certificate could not be loaded. Please verify the file path in the certificate configuration.</div>
             : isPdf
               ? <div className="certificate-document" style={{ width: `${zoom * 100}%`, height: `${zoom * 100}%` }}>
-                <iframe title={certificate.title} src={`${certificate.file}#toolbar=1&view=FitH`} />
+                <iframe title={certificate.title} src={`${certificateFile}#toolbar=1&view=FitH`} />
               </div>
               : <div className="certificate-image-zoom" style={{ width: `${zoom * 100}%`, height: `${zoom * 100}%` }}>
                 <img src={viewerFile} alt={certificate.title} onError={() => setError(true)} />
@@ -157,7 +163,7 @@ function CertificateViewer({ certificate, onClose }) {
 
 function CertificateCard({ certificate, onView, entranceVariants }) {
   const [previewError, setPreviewError] = useState(false)
-  const previewFile = certificate.preview ?? certificate.viewerFile ?? certificate.file
+  const previewFile = assetUrl(certificate.preview ?? certificate.viewerFile ?? certificate.file)
 
   return (
     <motion.article className="certificate-card" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.15 }} variants={entranceVariants} whileHover={{ y: -4 }}>
@@ -190,7 +196,7 @@ function ProjectCaseStudy({ project, index, featured = false, wide = false }) {
       variants={entranceVariants}
     >
       <figure className="project-artwork">
-        <img src={project.thumbnail} alt={project.thumbnailAlt} width="1200" height="600" loading="lazy" decoding="async" />
+        <img src={assetUrl(project.thumbnail)} alt={project.thumbnailAlt} width="1200" height="600" loading="lazy" decoding="async" />
         <span className="project-index">0{index + 1}</span>
         <figcaption>{project.thumbnail.endsWith('.png') ? 'Verified project screenshot' : 'Concept illustration · replace with screenshot when available'}</figcaption>
       </figure>
@@ -314,15 +320,6 @@ function App() {
   }, [theme])
 
   useEffect(() => {
-    const preference = window.matchMedia('(prefers-color-scheme: dark)')
-    const syncWithSystem = (event) => {
-      if (!window.localStorage.getItem(THEME_STORAGE_KEY)) setTheme(event.matches ? 'dark' : 'light')
-    }
-    preference.addEventListener('change', syncWithSystem)
-    return () => preference.removeEventListener('change', syncWithSystem)
-  }, [])
-
-  useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => entries.forEach((entry) => entry.isIntersecting && setActiveSection(entry.target.id)),
       { rootMargin: '-35% 0px -55%', threshold: 0 },
@@ -343,7 +340,11 @@ function App() {
 
   const toggleTheme = () => {
     const next = theme === 'dark' ? 'light' : 'dark'
-    window.localStorage.setItem(THEME_STORAGE_KEY, next)
+    try {
+      window.localStorage.setItem(THEME_STORAGE_KEY, next)
+    } catch {
+      // Theme switching should remain available if storage is blocked.
+    }
     setTheme(next)
   }
 
@@ -360,7 +361,7 @@ function App() {
             ))}
           </div>
           <ThemeToggle theme={theme} onToggle={toggleTheme} />
-          <a className="nav-resume" href={personal.resumeUrl} download>
+          <a className="nav-resume" href={assetUrl(personal.resumeUrl)} download>
             <Download size={16} /> Resume
           </a>
           <button className="menu-button" onClick={() => setMenuOpen(!menuOpen)} aria-expanded={menuOpen} aria-label="Toggle navigation">
@@ -372,8 +373,8 @@ function App() {
             {navItems.map(([id, label]) => (
               <button key={id} onClick={() => goTo(id)}>{label}<ChevronRight size={17} /></button>
             ))}
-              <a href={personal.resumeUrl} target="_blank" rel="noreferrer"><ExternalLink size={17} /> View resume</a>
-            <a href={personal.resumeUrl} download><Download size={17} /> Download resume</a>
+              <a href={assetUrl(personal.resumeUrl)} target="_blank" rel="noreferrer"><ExternalLink size={17} /> View resume</a>
+            <a href={assetUrl(personal.resumeUrl)} download><Download size={17} /> Download resume</a>
           </motion.div>
         )}
       </header>
@@ -394,8 +395,8 @@ function App() {
               </div>
               <div className="hero-actions">
                 <button className="button primary" onClick={() => goTo('projects')}>View My Projects <ArrowRight size={17} /></button>
-                <a className="button secondary" href={personal.resumeUrl} download><Download size={17} /> Download Resume</a>
-                <a className="button secondary" href={personal.resumeUrl} target="_blank" rel="noreferrer" aria-label="View resume in a new tab">View Resume <ExternalLink size={16} /></a>
+                <a className="button secondary" href={assetUrl(personal.resumeUrl)} download><Download size={17} /> Download Resume</a>
+                <a className="button secondary" href={assetUrl(personal.resumeUrl)} target="_blank" rel="noreferrer" aria-label="View resume in a new tab">View Resume <ExternalLink size={16} /></a>
                 <button className="button tertiary" onClick={() => goTo('contact')}>Contact Me <ArrowRight size={16} /></button>
               </div>
               <SocialLinks />
@@ -404,7 +405,7 @@ function App() {
             <motion.div className="hero-visual" initial={reduceMotion ? false : { opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: reduceMotion ? 0 : 0.8, delay: reduceMotion ? 0 : 0.12 }}>
               <div className="visual-orbit orbit-one" />
               <div className="visual-orbit orbit-two" />
-              <img className="hero-portrait" src="/images/mahathi-portrait.webp" alt="Portrait of Kanigiri Mahathi." width="548" height="636" decoding="async" />
+              <img className="hero-portrait" src={assetUrl('/images/mahathi-portrait.webp')} alt="Portrait of Kanigiri Mahathi." width="548" height="636" decoding="async" />
               <div className="floating-card floating-java"><Code2 size={18} /><div><small>Building with</small><b>Java + Spring</b></div></div>
             </motion.div>
           </div>
@@ -416,7 +417,7 @@ function App() {
             <motion.div className="about-grid" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} variants={entranceVariants}>
               <div className="about-visual">
                 <figure className="workspace-photo">
-                  <img src="/images/developer-workspace.webp" alt="A bright software developer workspace with a laptop, notebook, and desk essentials." width="1200" height="799" loading="lazy" decoding="async" />
+                  <img src={assetUrl('/images/developer-workspace.webp')} alt="A bright software developer workspace with a laptop, notebook, and desk essentials." width="1200" height="799" loading="lazy" decoding="async" />
                   <figcaption>Everyday tools for thoughtful engineering <span>Photography via Unsplash</span></figcaption>
                 </figure>
               </div>
@@ -476,7 +477,7 @@ function App() {
                 </div>
               </div>
               <figure className="quantum-visual">
-                <img src="/images/quantum-circuit.svg" alt="Quantum circuit illustration with qubit wires, gate symbols, and a controlled operation." width="720" height="440" loading="lazy" decoding="async" />
+                <img src={assetUrl('/images/quantum-circuit.svg')} alt="Quantum circuit illustration with qubit wires, gate symbols, and a controlled operation." width="720" height="440" loading="lazy" decoding="async" />
                 <figcaption>Quantum concepts · learning and project exploration</figcaption>
               </figure>
             </motion.div>
